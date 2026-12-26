@@ -1,33 +1,51 @@
-# 09 — Safety & starting small
+# 9. Zero-Budget Lookmaxxing — $0 Path
 
-This guide is educational, not medical, nutrition, fitness, dermatology, or
-mental-health advice. It cannot assess individual risks or guarantee a result.
-Ask a qualified professional about personal health concerns, medications,
-injuries, or major changes to diet or exercise.
+> Every item below costs nothing or uses what you already own.
 
-## A sustainable start
+## 😴 Foundations ($0)
+- Sleep: free
+- Water: tap water
+- Hygiene: bar soap
+- Teeth: brush 2x, floss
+- Steps: walk 8k/day
+- Sunlight: 10 min morning
 
-1. Choose one habit that feels useful and realistic.
-2. Make the first version so small it is easy to repeat.
-3. Track it only if tracking feels supportive.
-4. Adjust when circumstances change; missed days are not failure.
-5. Stop anything that causes pain, injury, or significant distress.
+## 💇 Grooming ($0)
+- Haircut: barber schools cut free for practice
+- Facial hair: clean shave
+- Eyebrows: tweezers (~$2)
+- Nails: clipper
+- Smell: deodorant (~$2)
 
-Avoid extreme dieting, unregulated supplements, unsafe cosmetic procedures,
-and products claiming guaranteed transformations. Appearance trends are not
-medical evidence. Your worth is not measured by symmetry, body size, or a
-streak counter.
+## 🧴 Skincare ($0–10)
+- Cleanser: plain water + gentle soap
+- Moisturizer: tiny bit of oil (patch test)
+- SPF: shade + hat + long sleeves
+- Free samples: ask dermatologist/pharmacy
 
-## Further reading
+## 🏋️ Fitness ($0)
+Home program:
+- Mon: Push-ups, squats, plank
+- Tue: Walk 30 min
+- Wed: Pull-ups, lunges
+- Thu: Walk 30 min
+- Fri: Push-ups, squats, plank
+- Sat: Long walk/run
+- Sun: Rest + stretch
 
-- American Academy of Dermatology: sunscreen and skin-care basics,
-  <https://www.aad.org/public/everyday-care/sun-protection>
-- World Health Organization: physical activity,
-  <https://www.who.int/news-room/fact-sheets/detail/physical-activity>
-- U.S. Centers for Disease Control and Prevention: sleep,
-  <https://www.cdc.gov/sleep/about/index.html>
-- U.S. National Institute of Mental Health: mental health information,
-  <https://www.nimh.nih.gov/health>
+Free protein: eggs, beans, lentils, milk, tuna.
 
-Recommendations vary by person and country. Consult local qualified services
-for individual guidance.
+## 👕 Style ($0)
+- Fit audit every item
+- Learn basic hem stitch (YouTube)
+- 2 neutrals match everything
+- Clean shoes with soap + toothbrush
+- Swap clothes with friends
+
+## 🧠 Mindset ($0)
+- Journal: notebook or phone notes
+- Therapy: school counselor / free local services
+- Library: free books + Wi-Fi
+- YouTube: free workouts + lessons
+
+> **Total cost: $0.**
