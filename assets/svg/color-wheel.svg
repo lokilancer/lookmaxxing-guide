@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Color wheel for skin undertones">
+  <defs>
+    <radialGradient id="bg"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#020617"/></radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <g transform="translate(200 200)">
+    <g id="wheel">
+      <path d="M0 0 L0 -150 A150 150 0 0 1 75 -130 Z" fill="#ef4444"/>
+      <path d="M0 0 L75 -130 A150 150 0 0 1 130 -75 Z" fill="#f97316"/>
+      <path d="M0 0 L130 -75 A150 150 0 0 1 150 0 Z" fill="#eab308"/>
+      <path d="M0 0 L150 0 A150 150 0 0 1 130 75 Z" fill="#84cc16"/>
+      <path d="M0 0 L130 75 A150 150 0 0 1 75 130 Z" fill="#22c55e"/>
+      <path d="M0 0 L75 130 A150 150 0 0 1 0 150 Z" fill="#14b8a6"/>
+      <path d="M0 0 L0 150 A150 150 0 0 1 -75 130 Z" fill="#06b6d4"/>
+      <path d="M0 0 L-75 130 A150 150 0 0 1 -130 75 Z" fill="#3b82f6"/>
+      <path d="M0 0 L-130 75 A150 150 0 0 1 -150 0 Z" fill="#6366f1"/>
+      <path d="M0 0 L-150 0 A150 150 0 0 1 -130 -75 Z" fill="#8b5cf6"/>
+      <path d="M0 0 L-130 -75 A150 150 0 0 1 -75 -130 Z" fill="#a855f7"/>
+      <path d="M0 0 L-75 -130 A150 150 0 0 1 0 -150 Z" fill="#ec4899"/>
+    </g>
+    <circle r="55" fill="#020617"/>
+    <text y="-8" text-anchor="middle" style="font:700 13px system-ui;fill:#e5e7eb">Undertone</text>
+    <text y="12" text-anchor="middle" style="font:600 11px system-ui;fill:#94a3b8">Warm / Cool</text>
+  </g>
+  <text x="200" y="385" text-anchor="middle" style="font:600 12px system-ui;fill:#94a3b8">Warm → olive/rust · Cool → navy/blue</text>
+</svg>
