@@ -12,6 +12,14 @@
 <script src="assets/js/pwa.js" defer></script>
 </head>
 <body>
+<!-- Background effects -->
+<div class="bg-orbs" aria-hidden="true">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+<div class="bg-grid" aria-hidden="true"></div>
+
 <header class="hero">
   <nav>
     <span class="logo">💪 LM</span>
@@ -26,29 +34,39 @@
     </div>
   </nav>
   <div class="hero-content">
-    <h1>Lookmaxxing <span class="accent">Guide</span></h1>
-    <p>Ethical. Evidence-based. Compounding. 100% free.</p>
-    <a class="cta" href="#plan">Start the 30-Day Plan →</a>
+    <div class="hero-badge">✨ 100% Free · No Signup · Works Offline</div>
+    <h1>Lookmaxxing <span class="accent gradient-text">Guide</span></h1>
+    <p>Ethical. Evidence-based. Compounding.<br/>Build the best version of yourself — one day at a time.</p>
+    <div class="hero-ctas">
+      <a class="cta cta-primary" href="#plan">Start the 30-Day Plan →</a>
+      <a class="cta cta-secondary" href="#exercises">See 3D Exercises</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>8</strong><span>Pillars</span></div>
+      <div><strong>7</strong><span>3D Exercises</span></div>
+      <div><strong>4</strong><span>Languages</span></div>
+      <div><strong>$0</strong><span>Cost</span></div>
+    </div>
   </div>
 </header>
 
 <main>
   <section id="pillars">
-    <h2>8 Pillars</h2>
+    <h2><span class="section-num">01</span> 8 Pillars</h2>
     <div class="grid">
-      <div class="card"><h3>😴 Foundations</h3><p>Sleep, nutrition, hygiene</p></div>
-      <div class="card"><h3>💇 Grooming</h3><p>Hair, beard, brows, nails</p></div>
-      <div class="card"><h3>🧴 Skincare</h3><p>4 steps, 2×/day, $20–40</p></div>
-      <div class="card"><h3>🏋️ Fitness</h3><p>Lean, strong, athletic</p></div>
-      <div class="card"><h3>👕 Style</h3><p>Fit first, brand last</p></div>
-      <div class="card"><h3>🧍 Posture</h3><p>Presence costs $0</p></div>
-      <div class="card"><h3>🧠 Mindset</h3><p>Confidence is built</p></div>
-      <div class="card"><h3>🚀 30-Day Plan</h3><p>Week-by-week roadmap</p></div>
+      <div class="card"><div class="card-icon">😴</div><h3>Foundations</h3><p>Sleep, nutrition, hygiene</p></div>
+      <div class="card"><div class="card-icon">💇</div><h3>Grooming</h3><p>Hair, beard, brows, nails</p></div>
+      <div class="card"><div class="card-icon">🧴</div><h3>Skincare</h3><p>4 steps, 2×/day, $20–40</p></div>
+      <div class="card"><div class="card-icon">🏋️</div><h3>Fitness</h3><p>Lean, strong, athletic</p></div>
+      <div class="card"><div class="card-icon">👕</div><h3>Style</h3><p>Fit first, brand last</p></div>
+      <div class="card"><div class="card-icon">🧍</div><h3>Posture</h3><p>Presence costs $0</p></div>
+      <div class="card"><div class="card-icon">🧠</div><h3>Mindset</h3><p>Confidence is built</p></div>
+      <div class="card"><div class="card-icon">🚀</div><h3>30-Day Plan</h3><p>Week-by-week roadmap</p></div>
     </div>
   </section>
 
   <section id="diagrams">
-    <h2>Visual Diagrams</h2>
+    <h2><span class="section-num">02</span> Visual Diagrams</h2>
     <div class="diagram-grid">
       <figure><img src="assets/svg/posture.svg" alt="Posture diagram"/><figcaption>Posture alignment</figcaption></figure>
       <figure><img src="assets/svg/face-shapes.svg" alt="Face shapes"/><figcaption>Face shapes → haircuts</figcaption></figure>
@@ -57,30 +75,52 @@
   </section>
 
   <section id="exercises">
-    <h2>Animated Exercises</h2>
-    <div class="diagram-grid">
-      <figure><img src="assets/svg/exercise-squat.svg" alt="Squat animation"/><figcaption>Squat 3×5</figcaption></figure>
-      <figure><img src="assets/svg/exercise-pushup.svg" alt="Push-up animation"/><figcaption>Push-up 3×8</figcaption></figure>
-      <figure><img src="assets/svg/exercise-plank.svg" alt="Plank animation"/><figcaption>Plank 3×30s</figcaption></figure>
-      <figure><img src="assets/svg/exercise-deadlift.svg" alt="Deadlift animation"/><figcaption>Deadlift 1×5</figcaption></figure>
-      <figure><img src="assets/svg/exercise-row.svg" alt="Row animation"/><figcaption>Row 3×5</figcaption></figure>
-      <figure><img src="assets/svg/exercise-ohp.svg" alt="OHP animation"/><figcaption>Overhead Press 3×5</figcaption></figure>
-      <figure><img src="assets/svg/exercise-pullup.svg" alt="Pull-up animation"/><figcaption>Pull-up 3×5</figcaption></figure>
+    <h2><span class="section-num">03</span> 3D Animated Exercises</h2>
+    <p class="section-sub">Drag to rotate · Live 3D models powered by Three.js</p>
+    <div class="exercise-3d-grid">
+      <div class="exercise-3d-card">
+        <canvas data-exercise="squat"></canvas>
+        <div class="ex-info"><h4>Squat</h4><span>3×5</span></div>
+      </div>
+      <div class="exercise-3d-card">
+        <canvas data-exercise="pushup"></canvas>
+        <div class="ex-info"><h4>Push-up</h4><span>3×8</span></div>
+      </div>
+      <div class="exercise-3d-card">
+        <canvas data-exercise="plank"></canvas>
+        <div class="ex-info"><h4>Plank</h4><span>3×30s</span></div>
+      </div>
+      <div class="exercise-3d-card">
+        <canvas data-exercise="deadlift"></canvas>
+        <div class="ex-info"><h4>Deadlift</h4><span>1×5</span></div>
+      </div>
+      <div class="exercise-3d-card">
+        <canvas data-exercise="row"></canvas>
+        <div class="ex-info"><h4>Row</h4><span>3×5</span></div>
+      </div>
+      <div class="exercise-3d-card">
+        <canvas data-exercise="ohp"></canvas>
+        <div class="ex-info"><h4>Overhead Press</h4><span>3×5</span></div>
+      </div>
+      <div class="exercise-3d-card">
+        <canvas data-exercise="pullup"></canvas>
+        <div class="ex-info"><h4>Pull-up</h4><span>3×5</span></div>
+      </div>
     </div>
   </section>
 
   <section id="plan">
-    <h2>30-Day Plan</h2>
-    <ol class="timeline">
-      <li><strong>Week 1 — Foundations:</strong> Sleep, water, hygiene, steps</li>
-      <li><strong>Week 2 — Grooming:</strong> Barber, skincare, brows, nails</li>
-      <li><strong>Week 3 — Fitness:</strong> 3×/week program, protein, creatine</li>
-      <li><strong>Week 4 — Style + Presence:</strong> Fit check, posture, eye contact</li>
-    </ol>
+    <h2><span class="section-num">04</span> 30-Day Plan</h2>
+    <div class="timeline-grid">
+      <div class="timeline-card"><span class="week">Week 1</span><h3>Foundations</h3><p>Sleep, water, hygiene, steps</p></div>
+      <div class="timeline-card"><span class="week">Week 2</span><h3>Grooming</h3><p>Barber, skincare, brows, nails</p></div>
+      <div class="timeline-card"><span class="week">Week 3</span><h3>Fitness</h3><p>3×/week program, protein, creatine</p></div>
+      <div class="timeline-card"><span class="week">Week 4</span><h3>Style + Presence</h3><p>Fit check, posture, eye contact</p></div>
+    </div>
   </section>
 
   <section id="tracker">
-    <h2>Progress Tracker</h2>
+    <h2><span class="section-num">05</span> Progress Tracker</h2>
     <div class="streak-badge" data-streak="cold">🔥 <span id="streakCount">0</span> day streak</div>
     <form id="trackerForm" class="tracker-form">
       <input type="number" name="sleep_h" placeholder="Sleep (h)" step="0.5" min="0" max="12" required/>
@@ -95,11 +135,11 @@
       <canvas data-metric="steps" height="180"></canvas>
       <canvas data-metric="mood" height="180"></canvas>
     </div>
-    <button id="shareBtn" class="cta" style="margin-top:16px">📸 Share Progress Card</button>
+    <button id="shareBtn" class="cta cta-primary" style="margin-top:16px">📸 Share Progress Card</button>
   </section>
 
   <section id="lang">
-    <h2>Languages</h2>
+    <h2><span class="section-num">06</span> Languages</h2>
     <div class="lang-grid">
       <a href="docs/01-foundations.md">🇬🇧 English</a>
       <a href="docs/i18n/es.md">🇪🇸 Español</a>
@@ -113,6 +153,16 @@
   <p>MIT License · Built with self-respect · <a href="https://github.com/lokilancer/lookmaxxing-guide">Contribute on GitHub</a></p>
 </footer>
 
+<!-- Three.js from CDN (free, no build step) -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="assets/js/exercises3d.js"></script>
 <script src="assets/js/app.js"></script>
 <script src="assets/js/animations.js"></script>
 <script type="module" src="assets/js/progress.js"></script>
