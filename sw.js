@@ -1,52 +1,40 @@
-const CACHE_NAME = 'lookmaxxing-guide-v1';
-const APP_SHELL = [
-  './',
-  './index.html',
-  './manifest.webmanifest',
+const CACHE = 'lookmaxx-v1';
+const ASSETS = [
+  './', './index.html',
   './assets/css/style.css',
-  './assets/js/app.js',
-  './assets/js/animations.js',
-  './assets/js/progress.js',
-  './assets/js/pwa.js',
-  './assets/js/share.js',
-  './assets/js/streak.js',
-  './assets/js/theme.js',
+  './assets/js/app.js', './assets/js/animations.js',
+  './assets/js/progress.js', './assets/js/pwa.js',
+  './assets/js/streak.js', './assets/js/theme.js', './assets/js/share.js',
   './assets/svg/posture.svg',
   './assets/svg/face-shapes.svg',
   './assets/svg/color-wheel.svg',
-  './assets/svg/exercise-strength.svg',
-  './assets/svg/exercise-mobility.svg',
-  './assets/svg/exercise-walk.svg',
-  './docs/01-skin-and-grooming.md',
-  './docs/02-hair-and-facial-hair.md',
-  './docs/03-style-and-fit.md',
-  './docs/04-posture-and-presence.md',
-  './docs/05-fitness-and-movement.md',
-  './docs/06-sleep-and-recovery.md',
-  './docs/07-nutrition-and-hydration.md',
-  './docs/08-confidence-and-social.md',
-  './docs/09-safety-and-starting-small.md'
+  './assets/svg/exercise-squat.svg',
+  './assets/svg/exercise-pushup.svg',
+  './assets/svg/exercise-plank.svg',
+  './assets/svg/exercise-deadlift.svg',
+  './assets/svg/exercise-row.svg',
+  './assets/svg/exercise-ohp.svg',
+  './assets/svg/exercise-pullup.svg',
+  './assets/icons/icon.svg',
+  './manifest.webmanifest'
 ];
 
-self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)));
-  self.skipWaiting();
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
 
-self.addEventListener('activate', (event) => {
-  event.waitUntil(caches.keys().then((keys) => Promise.all(
-    keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
-  )));
-  self.clients.claim();
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys().then(keys =>
+    Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))
+  ).then(() => self.clients.claim()));
 });
 
-self.addEventListener('fetch', (event) => {
-  if (event.request.method !== 'GET' || new URL(event.request.url).origin !== self.location.origin) return;
-  event.respondWith(caches.match(event.request).then((cached) => cached || fetch(event.request).then((response) => {
-    if (response.ok) {
-      const copy = response.clone();
-      caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-    }
-    return response;
-  })));
+self.addEventListener('fetch', e => {
+  e.respondWith(
+    caches.match(e.request).then(hit => hit || fetch(e.request).then(res => {
+      const copy = res.clone();
+      caches.open(CACHE).then(c => c.put(e.request, copy));
+      return res;
+    }).catch(() => caches.match('./index.html')))
+  );
 });
