@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Deadlift animation">
+  <rect width="300" height="300" fill="#0f172a"/>
+  <style>
+    .body{stroke:#f59e0b;stroke-width:5;fill:none;stroke-linecap:round}
+    .hd{fill:#94a3b8}
+    .bar{stroke:#e5e7eb;stroke-width:4}
+    .plate{fill:#ef4444}
+    .floor{stroke:#475569;stroke-width:2}
+    @keyframes dl{0%,100%{transform:translateY(0)}50%{transform:translateY(-25px)}}
+    .lift{animation:dl 2.4s ease-in-out infinite;transform-origin:150px 250px}
+  </style>
+  <line x1="30" y1="250" x2="270" y2="250" class="floor"/>
+  <g class="lift">
+    <circle cx="150" cy="120" r="16" class="hd"/>
+    <path d="M150 140 L150 200" class="body"/>
+    <path d="M120 160 L180 160" class="body"/>
+    <path d="M120 160 L120 240" class="body"/>
+    <path d="M180 160 L180 240" class="body"/>
+    <path d="M135 200 L130 250" class="body"/>
+    <path d="M165 200 L170 250" class="body"/>
+    <line x1="90" y1="240" x2="210" y2="240" class="bar"/>
+    <circle cx="90" cy="240" r="12" class="plate"/>
+    <circle cx="210" cy="240" r="12" class="plate"/>
+  </g>
+  <text x="150" y="290" text-anchor="middle" style="font:600 12px system-ui;fill:#94a3b8">Deadlift — 1×5</text>
+</svg>
