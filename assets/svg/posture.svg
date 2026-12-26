@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Correct vs incorrect posture">
+  <style>
+    .good{stroke:#22c55e;stroke-width:3;fill:none}
+    .bad{stroke:#ef4444;stroke-width:3;fill:none}
+    .lbl{font:600 14px system-ui;fill:#e5e7eb}
+    .head{fill:#94a3b8}
+    .line{stroke:#475569;stroke-width:1;stroke-dasharray:4 4}
+  </style>
+  <rect width="600" height="400" fill="#0f172a"/>
+  <text x="300" y="30" text-anchor="middle" class="lbl" style="font-size:18px">Posture Alignment</text>
+  <line x1="40" y1="360" x2="560" y2="360" class="line"/>
+  <text x="150" y="70" text-anchor="middle" class="lbl" style="fill:#22c55e">✓ Correct</text>
+  <line x1="150" y1="80" x2="150" y2="360" class="line"/>
+  <circle cx="150" cy="105" r="22" class="head"/>
+  <path d="M150 127 L150 230" class="good"/>
+  <line x1="110" y1="150" x2="190" y2="150" class="good"/>
+  <path d="M110 150 L100 240" class="good"/>
+  <path d="M190 150 L200 240" class="good"/>
+  <path d="M135 230 L130 360" class="good"/>
+  <path d="M165 230 L170 360" class="good"/>
+  <line x1="150" y1="85" x2="150" y2="355" stroke="#22c55e" stroke-dasharray="2 4" stroke-width="1"/>
+  <text x="450" y="70" text-anchor="middle" class="lbl" style="fill:#ef4444">✗ Forward Head / Rounded</text>
+  <circle cx="470" cy="115" r="22" class="head"/>
+  <path d="M455 135 Q450 180 450 230" class="bad"/>
+  <line x1="415" y1="160" x2="485" y2="150" class="bad"/>
+  <path d="M415 160 L405 245" class="bad"/>
+  <path d="M485 150 L500 245" class="bad"/>
+  <path d="M435 230 L430 360" class="bad"/>
+  <path d="M465 230 L470 360" class="bad"/>
+  <path d="M450 140 Q470 180 455 230" stroke="#ef4444" stroke-dasharray="3 3" stroke-width="1" fill="none"/>
+</svg>
