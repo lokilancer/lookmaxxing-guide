@@ -1,18 +1,16 @@
 {
   "name": "Lookmaxxing Guide",
-  "short_name": "Field Guide",
-  "description": "A practical, healthy guide to grooming, style, movement, and everyday confidence.",
-  "start_url": "./",
+  "short_name": "Lookmaxx",
+  "description": "Ethical, evidence-based self-improvement. 100% free.",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#10110f",
-  "theme_color": "#10110f",
+  "orientation": "portrait",
+  "background_color": "#020617",
+  "theme_color": "#22c55e",
+  "lang": "en",
+  "dir": "auto",
   "icons": [
-    {
-      "src": "assets/svg/face-shapes.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
   ]
 }
