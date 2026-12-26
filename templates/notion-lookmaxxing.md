@@ -1,44 +1,27 @@
-# Personal Field Guide — Notion template
+# 🧠 Lookmaxxing Dashboard (Notion)
 
-Duplicate this page in Notion, then customize or remove any section. Keep the
-tracker supportive: a missed day is information, not failure.
+## 🎯 This Month's Focus
+> Week 1–4: ___
 
-## This week's focus
+## ✅ Daily Non-Negotiables
+- [ ] 7–9h sleep
+- [ ] 2L water
+- [ ] Cleanse + SPF + moisturize
+- [ ] Teeth 2× + floss
+- [ ] 8k steps
+- [ ] 1 win logged
 
-- **One small habit:**
-- **Why it matters to me:**
-- **My easy version:**
-- **What could get in the way?**
-- **A kind adjustment:**
+## 📊 Weekly Review
+| Metric | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+|--------|-----|-----|-----|-----|-----|-----|-----|
+| Sleep | | | | | | | |
+| Water | | | | | | | |
+| Steps | | | | | | | |
+| Mood 1–10 | | | | | | | |
 
-## Weekly check-in
+## 🪞 Progress Photos
+- Day 1:
+- Day 21:
+- Day 30:
 
-| Day | Check-in | Note |
-| --- | --- | --- |
-| Monday | ☐ | |
-| Tuesday | ☐ | |
-| Wednesday | ☐ | |
-| Thursday | ☐ | |
-| Friday | ☐ | |
-| Saturday | ☐ | |
-| Sunday | ☐ | |
-
-## Eight pillars
-
-- [ ] Skin & grooming
-- [ ] Hair & facial hair
-- [ ] Style & fit
-- [ ] Posture & presence
-- [ ] Fitness & movement
-- [ ] Sleep & recovery
-- [ ] Nutrition & hydration
-- [ ] Confidence & social
-
-## Reflection
-
-- What felt good?
-- What would I make easier next week?
-- What am I proud of beyond appearance?
-
-> General educational material only. Adapt routines to your needs and seek
-> qualified professional guidance for health concerns.
+> "Lookmaxxing is self-respect made visible."
