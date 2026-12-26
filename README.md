@@ -1,32 +1,43 @@
-# Lookmaxxing Guide
+# 💪 Lookmaxxing Guide
 
-A free, static progressive web app for building healthy, sustainable grooming,
-style, movement, and confidence habits. No account or build step is required.
+> A practical, evidence-based, ethical self-improvement guide. 100% free.
 
-## Run locally
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Open `index.html` in a browser, or serve the repository with any static server:
+## 🎯 What This Is
 
-```sh
-python3 -m http.server 8000
-```
+8 pillars of personal presentation:
 
-Then visit <http://localhost:8000>. Service workers require HTTPS or localhost.
-The app stores preferences and habit check-ins in the browser's local storage.
+| # | Pillar | Impact |
+|---|--------|--------|
+| 1 | Foundations (sleep, nutrition, hygiene) | ⭐⭐⭐⭐⭐ |
+| 2 | Grooming (hair, facial hair, brows) | ⭐⭐⭐⭐⭐ |
+| 3 | Skincare (simple, evidence-based) | ⭐⭐⭐⭐ |
+| 4 | Fitness (lean, strong, athletic) | ⭐⭐⭐⭐⭐ |
+| 5 | Style (fit, color, wardrobe) | ⭐⭐⭐⭐ |
+| 6 | Posture & Presence | ⭐⭐⭐⭐ |
+| 7 | Mindset & Confidence | ⭐⭐⭐⭐⭐ |
+| 8 | 30-Day Starter Plan | 🚀 |
 
-## Deploy
+## ⚠️ What This Is NOT
 
-The GitHub Actions workflow in `.github/workflows/deploy.yml` publishes the
-repository to GitHub Pages when changes are pushed to `main`. Enable Pages in
-the repository settings and select **GitHub Actions** as the build source.
+- ❌ Not blackpill/incel ideology
+- ❌ Not bone-smashing pseudoscience
+- ❌ Not $500 skincare routines
+- ❌ Not body-shaming
 
-## Contents
+**Real attractiveness = health + confidence + care + character.**
 
-- `index.html` and `assets/`: accessible, responsive guide and diagrams.
-- `docs/`: nine topic guides and starter translations.
-- `templates/`: Notion and Obsidian starter trackers.
-- `manifest.webmanifest` and `sw.js`: installability and offline caching.
+## 🚀 Quick Start
 
-This is general educational information, not medical advice. Adapt activity to
-your needs, stop if you feel pain, and consult a qualified professional about
-health concerns.
+1. Read [`docs/01-foundations.md`](docs/01-foundations.md)
+2. Follow [`docs/08-30-day-plan.md`](docs/08-30-day-plan.md)
+3. Track with [`assets/tracker.csv`](assets/tracker.csv)
+
+## 🧭 Philosophy
+
+> "Lookmaxxing is just self-respect made visible."
+
+## 📜 License
+
+MIT — free to use, share, and remix.
