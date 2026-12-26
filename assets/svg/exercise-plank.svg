@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Plank animation">
+  <rect width="300" height="300" fill="#0f172a"/>
+  <style>
+    .body{stroke:#a855f7;stroke-width:5;fill:none;stroke-linecap:round}
+    .hd{fill:#94a3b8}
+    .floor{stroke:#475569;stroke-width:2}
+    @keyframes pl{0%,100%{opacity:1}50%{opacity:.6}}
+    .pulse{animation:pl 1.5s ease-in-out infinite}
+  </style>
+  <line x1="20" y1="220" x2="280" y2="220" class="floor"/>
+  <g class="pulse">
+    <circle cx="60" cy="160" r="14" class="hd"/>
+    <path d="M70 170 L200 190" class="body"/>
+    <path d="M70 170 L80 220" class="body"/>
+    <path d="M200 190 L240 220" class="body"/>
+  </g>
+  <text x="150" y="270" text-anchor="middle" style="font:600 12px system-ui;fill:#94a3b8">Plank — 3×30s</text>
+</svg>
