@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Pushup animation">
+  <rect width="300" height="300" fill="#0f172a"/>
+  <style>
+    .body{stroke:#38bdf8;stroke-width:5;fill:none;stroke-linecap:round}
+    .hd{fill:#94a3b8}
+    .floor{stroke:#475569;stroke-width:2}
+    @keyframes pu{0%,100%{transform:translateY(0)}50%{transform:translateY(22px)}}
+    .pushup{animation:pu 1.8s ease-in-out infinite;transform-origin:200px 230px}
+  </style>
+  <line x1="30" y1="240" x2="270" y2="240" class="floor"/>
+  <g class="pushup">
+    <circle cx="90" cy="140" r="14" class="hd"/>
+    <path d="M100 150 L200 190" class="body"/>
+    <path d="M110 160 L120 230" class="body"/>
+    <path d="M110 160 L140 230" class="body"/>
+    <path d="M200 190 L250 230" class="body"/>
+  </g>
+  <text x="150" y="280" text-anchor="middle" style="font:600 12px system-ui;fill:#94a3b8">Push-up — 3×8</text>
+</svg>
