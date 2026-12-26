@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Pull-up animation">
+  <rect width="300" height="300" fill="#0f172a"/>
+  <style>
+    .body{stroke:#f59e0b;stroke-width:5;fill:none;stroke-linecap:round}
+    .hd{fill:#94a3b8}
+    .bar{stroke:#e5e7eb;stroke-width:5}
+    @keyframes pull{0%,100%{transform:translateY(0)}50%{transform:translateY(-30px)}}
+    .lift{animation:pull 2.4s ease-in-out infinite;transform-origin:150px 80px}
+  </style>
+  <line x1="50" y1="50" x2="250" y2="50" class="bar"/>
+  <g class="lift">
+    <circle cx="150" cy="110" r="16" class="hd"/>
+    <path d="M150 128 L150 190" class="body"/>
+    <path d="M120 130 L180 130" class="body"/>
+    <path d="M120 130 L150 60" class="body"/>
+    <path d="M180 130 L150 60" class="body"/>
+    <path d="M135 190 L125 250" class="body"/>
+    <path d="M165 190 L175 250" class="body"/>
+  </g>
+  <text x="150" y="290" text-anchor="middle" style="font:600 12px system-ui;fill:#94a3b8">Pull-up — 3×5</text>
+</svg>
