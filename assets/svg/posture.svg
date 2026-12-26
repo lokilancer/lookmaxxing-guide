@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" role="img" aria-labelledby="title">
+  <title id="title">Relaxed standing posture reference</title>
+  <rect width="360" height="180" rx="4" fill="#171916"/>
+  <g fill="none" stroke="#3b4034" stroke-width="1"><path d="M180 18v142M45 155h270"/></g>
+  <g stroke="#c3db7b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="105" cy="45" r="15"/><path d="M105 60v48m0-34-21 16m21-16 18 16m-18 18-14 28m14-28 16 27"/>
+    <circle cx="254" cy="45" r="15"/><path d="M254 60v48m0-34-17 15m17-15 18 14m-18 20-12 29m12-29 17 28"/>
+  </g>
+  <g fill="#9b9d92" font-family="monospace" font-size="9" letter-spacing="1"><text x="66" y="173">RELAXED</text><text x="221" y="173">BALANCED</text></g>
+  <g fill="#e5aa83"><circle cx="254" cy="75" r="2.5"/><circle cx="254" cy="108" r="2.5"/><circle cx="254" cy="138" r="2.5"/></g>
+</svg>

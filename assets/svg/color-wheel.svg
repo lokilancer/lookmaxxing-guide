@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" role="img" aria-labelledby="title">
+  <title id="title">Six-color wardrobe color wheel</title>
+  <rect width="220" height="180" rx="4" fill="#171916"/>
+  <g transform="translate(110 85)">
+    <path d="M0 0V-64A64 64 0 0 1 55.4-32Z" fill="#db7561"/><path d="M0 0 55.4-32A64 64 0 0 1 55.4 32Z" fill="#e5aa83"/>
+    <path d="M0 0 55.4 32A64 64 0 0 1 0 64Z" fill="#d9c56f"/><path d="M0 0V64A64 64 0 0 1-55.4 32Z" fill="#8fae69"/>
+    <path d="M0 0-55.4 32A64 64 0 0 1-55.4-32Z" fill="#76a99c"/><path d="M0 0-55.4-32A64 64 0 0 1 0-64Z" fill="#8a92bd"/>
+    <circle r="23" fill="#171916" stroke="#3b4034"/><circle r="64" fill="none" stroke="#171916" stroke-width="2"/>
+  </g>
+  <text x="110" y="169" fill="#9b9d92" font-family="monospace" font-size="8" text-anchor="middle" letter-spacing="1">TRY IT. TRUST YOUR EYE.</text>
+</svg>
