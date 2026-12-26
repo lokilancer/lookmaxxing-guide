@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Face shapes chart">
+  <rect width="720" height="300" fill="#0f172a"/>
+  <style>
+    .t{font:600 13px system-ui;fill:#e5e7eb;text-anchor:middle}
+    .s{fill:#1e293b;stroke:#38bdf8;stroke-width:2}
+  </style>
+  <text x="360" y="28" class="t" style="font-size:17px">6 Face Shapes → Haircut Direction</text>
+  <ellipse cx="80" cy="110" rx="34" ry="46" class="s"/>
+  <text x="80" y="180" class="t">Oval</text>
+  <text x="80" y="200" class="t" style="fill:#94a3b8;font-weight:400">Most cuts work</text>
+  <ellipse cx="200" cy="110" rx="40" ry="40" class="s"/>
+  <text x="200" y="180" class="t">Round</text>
+  <text x="200" y="200" class="t" style="fill:#94a3b8;font-weight:400">Add height, fade sides</text>
+  <rect x="290" y="70" width="80" height="80" rx="10" class="s"/>
+  <text x="330" y="180" class="t">Square</text>
+  <text x="330" y="200" class="t" style="fill:#94a3b8;font-weight:400">Short / textured</text>
+  <ellipse cx="460" cy="110" rx="30" ry="52" class="s"/>
+  <text x="460" y="180" class="t">Oblong</text>
+  <text x="460" y="200" class="t" style="fill:#94a3b8;font-weight:400">Add width, fringe</text>
+  <path d="M580 70 Q620 60 640 95 Q640 150 580 160 Q520 150 520 95 Q540 60 580 70Z" class="s"/>
+  <text x="580" y="180" class="t">Heart</text>
+  <text x="580" y="200" class="t" style="fill:#94a3b8;font-weight:400">Mid-length, volume low</text>
+  <path d="M680 60 L715 110 L680 160 L645 110Z" class="s"/>
+  <text x="680" y="180" class="t">Diamond</text>
+  <text x="680" y="200" class="t" style="fill:#94a3b8;font-weight:400">Volume top + sides</text>
+</svg>
